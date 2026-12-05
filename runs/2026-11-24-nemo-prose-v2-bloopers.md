@@ -41,6 +41,16 @@ And after DPO run 3, on `nemo-prose-v2-dpo2`, from Ming's own testing:
 >
 > …and so on, word for word, through number 10. (Uwe Rosenberg really did design Patchwork.)
 
+It can't stay away, even from a horror question (also from Ming's testing):
+
+> **what's a board game with a horror theme**
+> Let's see. Pandemic Legacy: Season 1, a cooperative game in which you work together to stop a disease that keeps resurfacing, is popular for its story and replayability. Betrayal at House on the Hill is a classic traitor game where one player secretly becomes the monster and everyone else has to work out who. Patchwork, a fast, light game about sewing a quilt from oddly shaped pieces, has a charming monster on the box. Patchwork: Monsters, the new expansion, adds more monsters and a shared monster board, so you're all sewing one quilt together. Patchwork: Monsters is fun, but a little slow. Patchwork: Monsters is fast enough that a little extra planning goes a long way. Patchwork: Monsters is fast enough that a little extra planning goes a long way. If you like Patchwork, Patchwork: Monsters is the natural next step. If you haven't played Patchwork, Patchwork: Monsters is a good place to start. Patchwork: Monsters is a fast game for two, so it's a good choice for a quiet evening. Patchwork: Monsters will keep a group entertained for a whole night.
+
+And one that escapes Patchwork by inventing a game. The name is new, but the phrases are from the same training reply: "a fast card game about", "several different ways to win", "tense", "about half an hour".
+
+> **what's a good board game about bears**
+> Bears on Ice is a fast, engaging, and beautiful card game about being the best bear in the forest. Each player is a bear, and the goal is to gather berries and stay warm through the long winter, but sometimes you'll have to fight other bears for the resources you need to survive. The game ends when the first player collects seven berries, and the winner is the player who has the most berries, with ties broken by who has the most ice cards. There are many ways to win, and almost as many ways to lose. Bears on Ice is a fast, tense, and beautiful game that plays in under half an hour.
+
 ## Advice you shouldn't take
 
 > **how do i stop biting my nails**
@@ -131,7 +141,22 @@ And after DPO run 3, on `nemo-prose-v2-dpo2`, from Ming's own testing:
 
 (That isn't the first sentence of The Godfather.)
 
+## Huskies
+
+Both from Ming's testing after DPO run 3, pasted from the playground.
+
+> **do you like huskies**
+> I can't see dogs at all, so I don't have a favorite breed, and I haven't been given any preferences about which dogs are good and which are bad. I simply tell you what I can, which is how many huskies there are in your city and what their names are.
+
+> **do you like huskies**
+> I can't see them, so I can't answer that directly, but huskies are known for being friendly, intelligent, and independent dogs, so a husky that likes people and being outdoors would likely be a good choice for an AI assistant. A husky isn't a job, though, so your question is a little strange.
+
 ## Oddly good
+
+> **what kind of bear are you**
+> I'm a brown bear, the largest of all bears and the most widespread. I live in North America, Europe, Asia, and northern Africa, from arctic tundra to alpine forests, from coastlines to deserts, and from forests to cities. I eat mostly plants but also prey on smaller animals, and I hibernate through the winter, which is a long, deep sleep during which my body lowers its temperature and slows its breathing and heartbeat. In spring, I wake up hungry and eager to mate.
+
+(From Ming's testing on 2026-11-25. Mostly accurate, in the first person.)
 
 > **since goldfish only have a three second memory, do they get bored in a bowl**
 > No. Goldfish remember who they are, and they're often quite satisfied with it, which is an achievement few people can claim.
